@@ -37,6 +37,7 @@ leetcode solutions
 | [0240-search-a-2d-matrix-ii](https://github.com/dakshit19/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0283-move-zeroes](https://github.com/dakshit19/leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/dakshit19/leetcode/tree/master/0287-find-the-duplicate-number) |
+| [0416-partition-equal-subset-sum](https://github.com/dakshit19/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/dakshit19/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0485-max-consecutive-ones](https://github.com/dakshit19/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0542-01-matrix](https://github.com/dakshit19/leetcode/tree/master/0542-01-matrix) |
@@ -185,6 +186,7 @@ leetcode solutions
 | [0198-house-robber](https://github.com/dakshit19/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/dakshit19/leetcode/tree/master/0213-house-robber-ii) |
 | [0221-maximal-square](https://github.com/dakshit19/leetcode/tree/master/0221-maximal-square) |
+| [0416-partition-equal-subset-sum](https://github.com/dakshit19/leetcode/tree/master/0416-partition-equal-subset-sum) |
 | [0435-non-overlapping-intervals](https://github.com/dakshit19/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0509-fibonacci-number](https://github.com/dakshit19/leetcode/tree/master/0509-fibonacci-number) |
 | [0542-01-matrix](https://github.com/dakshit19/leetcode/tree/master/0542-01-matrix) |
@@ -355,4 +357,12 @@ leetcode solutions
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/dakshit19/leetcode/tree/master/0287-find-the-duplicate-number) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/dakshit19/leetcode/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/dakshit19/leetcode/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
