@@ -77,6 +77,7 @@ leetcode solutions
 | [0070-climbing-stairs](https://github.com/dakshit19/leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/dakshit19/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/dakshit19/leetcode/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/dakshit19/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/dakshit19/leetcode/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/dakshit19/leetcode/tree/master/1922-count-good-numbers) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/dakshit19/leetcode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -369,4 +370,8 @@ leetcode solutions
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/dakshit19/leetcode/tree/master/0416-partition-equal-subset-sum) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/dakshit19/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
