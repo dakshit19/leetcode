@@ -52,6 +52,7 @@ leetcode solutions
 | [3350-adjacent-increasing-subarrays-detection-ii](https://github.com/dakshit19/leetcode/tree/master/3350-adjacent-increasing-subarrays-detection-ii) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/dakshit19/leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/dakshit19/leetcode/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3842-toggle-light-bulbs](https://github.com/dakshit19/leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/dakshit19/leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 | [4034-minimum-bishop-moves-to-reach-target](https://github.com/dakshit19/leetcode/tree/master/4034-minimum-bishop-moves-to-reach-target) |
 ## Binary Search
@@ -146,6 +147,7 @@ leetcode solutions
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/dakshit19/leetcode/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/dakshit19/leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/dakshit19/leetcode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3842-toggle-light-bulbs](https://github.com/dakshit19/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Merge Sort
 |  |
 | ------- |
@@ -172,6 +174,7 @@ leetcode solutions
 | [0169-majority-element](https://github.com/dakshit19/leetcode/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/dakshit19/leetcode/tree/master/0229-majority-element-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/dakshit19/leetcode/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [3842-toggle-light-bulbs](https://github.com/dakshit19/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -227,6 +230,7 @@ leetcode solutions
 | [0054-spiral-matrix](https://github.com/dakshit19/leetcode/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/dakshit19/leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/dakshit19/leetcode/tree/master/2181-merge-nodes-in-between-zeros) |
+| [3842-toggle-light-bulbs](https://github.com/dakshit19/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Tree
 |  |
 | ------- |
